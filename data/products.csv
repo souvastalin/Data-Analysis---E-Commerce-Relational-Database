@@ -1,0 +1,51 @@
+product_id,name,category,base_price
+1,Apple MacBook Air M3,Electronics,114900.0
+2,Apple MacBook Air M2,Electronics,99900.0
+3,Noise Buds VS104 earbuds,Electronics,1299.0
+4,Noise ANC noise-canceling earbuds,Electronics,2999.0
+5,boAt Aavante Bar 1500 soundbar,Electronics,6999.0
+6,boAt Aavante Bar 3150D soundbar,Electronics,12999.0
+7,boAt Stone 350 speaker,Electronics,1499.0
+8,Digital multimeter DT830D,Electronics,449.0
+9,Digital multimeter (auto-range),Electronics,1299.0
+10,Logitech M235 wireless mouse,Electronics,799.0
+11,HP 15s laptop,Electronics,52990.0
+12,Samsung 27-inch monitor,Electronics,15499.0
+13,Anker 20000mAh power bank,Electronics,2499.0
+14,SanDisk 128GB USB drive,Electronics,899.0
+15,Bougainvillea live plant,Garden & Outdoor,299.0
+16,Madhumalati (Rangoon Creeper) vine,Garden & Outdoor,349.0
+17,Drip irrigation kit (25m),Garden & Outdoor,1199.0
+18,Drip irrigation kit (50m),Garden & Outdoor,1999.0
+19,Pruning secateurs,Garden & Outdoor,499.0
+20,Garden hose 15m,Garden & Outdoor,899.0
+21,Terracotta planter set,Garden & Outdoor,749.0
+22,Organic potting soil 10kg,Garden & Outdoor,399.0
+23,Money plant (Golden Pothos),Garden & Outdoor,199.0
+24,Tulsi (Holy Basil) live plant,Garden & Outdoor,149.0
+25,Handheld garden weeder,Garden & Outdoor,249.0
+26,Solar-powered garden lights (set of 4),Garden & Outdoor,1299.0
+27,Ceremonial grade Matcha powder,Grocery & Wellness,899.0
+28,Organic Amaranth (Rajgira) 1kg,Grocery & Wellness,220.0
+29,Omega-3 health supplements,Grocery & Wellness,749.0
+30,Cold-pressed coconut oil 1L,Grocery & Wellness,499.0
+31,Organic quinoa 500g,Grocery & Wellness,349.0
+32,Raw forest honey 500g,Grocery & Wellness,425.0
+33,Whey protein isolate 1kg,Grocery & Wellness,2999.0
+34,Multivitamin tablets (60 count),Grocery & Wellness,599.0
+35,Organic green tea (100 bags),Grocery & Wellness,399.0
+36,Almonds (California) 500g,Grocery & Wellness,549.0
+37,Chia seeds 500g,Grocery & Wellness,299.0
+38,Apple cider vinegar 500ml,Grocery & Wellness,329.0
+39,Cotton-blend A-line dress,Apparel,1299.0
+40,Jockey innerwear pack,Apparel,699.0
+41,Cotton pajama set,Apparel,999.0
+42,Men's cotton crew-neck t-shirt,Apparel,499.0
+43,Women's kurta set,Apparel,1499.0
+44,Slim-fit denim jeans,Apparel,1799.0
+45,Merino wool sweater,Apparel,2499.0
+46,Cotton formal shirt,Apparel,1099.0
+47,Athletic running shorts,Apparel,799.0
+48,Hooded sweatshirt,Apparel,1399.0
+49,Ankle socks (pack of 5),Apparel,349.0
+50,Silk-blend saree,Apparel,3499.0
